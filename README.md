@@ -1,6 +1,6 @@
 # 粉象购物省钱管家 · Kimi Plugin
 
-版本 1.1.6 ｜ 维护方：粉象生活 ｜ 官网：https://ai.fenxianglife.com
+版本 1.1.7 ｜ 维护方：粉象生活 ｜ 官网：https://ai.fenxianglife.com
 
 ## 安装
 
