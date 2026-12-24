@@ -1,0 +1,48 @@
+{
+  "name": "fenxiang-saving-assistant",
+  "version": "1.1.6",
+  "description": "Fenxiang shopping saving assistant: multi-platform price comparison across Taobao/Tmall, JD and Vipshop, historical prices, coupons, best-buy advice, budget-based recommendations, and A2A agent access (read-only).",
+  "keywords": [
+    "shopping",
+    "price-comparison",
+    "history-price",
+    "mcp",
+    "a2a",
+    "fenxiang"
+  ],
+  "author": "粉象生活",
+  "homepage": "https://ai.fenxianglife.com",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": {
+    "fenxiang-saving-assistant": {
+      "url": "https://api.fenxianglife.com/njia/mcp"
+    },
+    "fenxiang-a2a": {
+      "command": "python3",
+      "args": [
+        "./skills/fenxiang-saving-assistant/scripts/fenxiang_a2a.py",
+        "mcp"
+      ],
+      "cwd": "./"
+    }
+  },
+  "interface": {
+    "displayName": "粉象购物省钱管家",
+    "shortDescription": "淘宝、天猫、京东、唯品会购物比价、历史最低价、优惠券与省钱买法查询，按预算挑好物并支持多款对比；只读查询，不下单。",
+    "longDescription": "淘宝、天猫、京东、唯品会购物比价、选品导购与省钱助手。报型号或品名，多平台同款比价并查官方旗舰店/自营最低价；发链接、淘口令或标题，看历史最低价、价格曲线、优惠券、国补与更省买法，判断值不值得买、要不要等大促；按预算、规格参数、尺码或办公采购/组合清单挑3C数码、家电、服饰等好价商品，支持多款对比。",
+    "developerName": "粉象生活",
+    "websiteURL": "https://ai.fenxianglife.com",
+    "defaultLocale": "zh-CN",
+    "mcpOverrides": {
+      "fenxiang-saving-assistant": {
+        "displayName": "粉象公开比价 MCP",
+        "description": "免 Key 的多平台比价、历史价与选品工具"
+      },
+      "fenxiang-a2a": {
+        "displayName": "粉象 A2A 智能体桥",
+        "description": "桥接 A2A 端点，需在环境变量 FENXIANG_A2A_API_KEY 配置用户自己的 Key"
+      }
+    }
+  }
+}

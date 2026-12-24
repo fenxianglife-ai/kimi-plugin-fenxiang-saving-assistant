@@ -1,0 +1,11 @@
+{
+  "version": "2",
+  "plugins": [
+    {
+      "id": "fenxiang-saving-assistant",
+      "displayName": "粉象购物省钱管家",
+      "description": "淘宝、天猫、京东、唯品会购物比价、历史最低价、优惠券与省钱买法查询，按预算挑好物并支持多款对比；只读查询，不下单。",
+      "source": "https://github.com/fenxianglife-ai/kimi-plugin-fenxiang-saving-assistant"
+    }
+  ]
+}
